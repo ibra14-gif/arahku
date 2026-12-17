@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arahku: Kenali Dirimu, Temukan Arahmu</title>
+<meta name="description" content="Tes pengenalan diri: kekuatan, area tumbuh, minat, dan arah karier, dilanjutkan roadmap belajar yang disesuaikan dengan hidupmu.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#" id="brandLink"><img class="brand-logo" src="logo.svg" alt="" aria-hidden="true" width="34" height="34">Arahku<span class="brand-dot">.</span></a>
+    <span class="proto-badge">Prototipe</span>
+    <nav class="topnav">
+      <button class="nav-btn" id="navHome" type="button">Beranda</button>
+      <button class="nav-btn hidden" id="navResult" type="button">Profilku</button>
+      <button class="nav-btn hidden" id="navRoadmap" type="button">Roadmap</button>
+    </nav>
+    <div class="lang-toggle" role="group" aria-label="Bahasa / Language">
+      <button class="lang-btn" id="langId" type="button" aria-pressed="true">ID</button>
+      <button class="lang-btn" id="langEn" type="button" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <!-- LANDING -->
+  <section id="view-landing" class="view">
+    <div class="hero">
+      <div class="sky" aria-hidden="true">
+        <span class="cloud c1"></span><span class="cloud c2"></span><span class="cloud c3"></span>
+        <svg class="silhouette" viewBox="0 0 320 420" fill="none" aria-hidden="true">
+          <path class="halo" d="M196 34c58 10 96 62 96 124 0 44-20 74-42 98 16 26 24 58 26 92 0 26-6 48-18 66H84c-6-34 2-66 22-92C78 300 58 268 52 228c-4-30 4-58 22-80-8-26-2-56 18-78C116 44 156 28 196 34Z"/>
+          <path class="form" d="M192 52c48 9 80 53 80 106 0 38-17 64-36 85 14 23 21 51 21 81 0 22-5 40-14 54H98c-5-29 2-56 19-78-24-19-41-46-46-80-3-26 4-50 19-69-7-22-2-47 15-66 20-22 53-38 87-33Z"/>
+          <path class="closed-eye" d="M118 158c10 7 24 7 34 0"/>
+          <path class="breath" d="M96 252c26 18 58 24 90 16"/>
+        </svg>
+        <span class="chip chip-a"><i></i>Kekuatan<b>terbaca</b></span>
+        <span class="chip chip-b"><i></i>Minat<b>dominan</b></span>
+        <span class="chip chip-c"><i></i>Arah karier<b>relevan</b></span>
+        <span class="link-line l1"></span><span class="link-line l2"></span><span class="link-line l3"></span>
+        <div class="score-card"><span class="score-badge">Profil</span>
+          <p>Profil dirimu</p>
+          <div class="dot-ring"><strong>43</strong><span>atau 69 pertanyaan refleksi</span></div>
+          <small>Kekuatan, minat, dan arahmu dalam satu gambaran</small>
+        </div>
+      </div>
+      <svg class="doodle doodle-spark" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4v10M24 34v10M4 24h10M34 24h10M10 10l7 7M31 31l7 7M38 10l-7 7M17 31l-7 7"/></svg>
+      <svg class="doodle doodle-swirl" viewBox="0 0 80 44" aria-hidden="true"><path d="M4 34c14-22 30-28 42-20 9 6 4 18-6 18-8 0-10-9-3-13 9-5 24 2 39 8"/></svg>
+      <svg class="doodle doodle-arrow" viewBox="0 0 72 52" aria-hidden="true"><path d="M6 8c18 26 38 34 58 32M52 28l13 12-17 4"/></svg>
+      <p class="eyebrow">Kenali dirimu, temukan arahmu, bertumbuh pelan-pelan</p>
+      <h1>Kamu sebenarnya<br>kuat di mana,<br><em>dan mau ke mana?</em></h1>
+      <p class="hero-sub">Jawab survei singkat dan studi kasus pilihan. Arahku membantumu melihat kekuatan, area tumbuh, minat, dan tujuanmu, lalu menyusun arah karier beserta roadmap belajar yang realistis dengan kesibukanmu.</p>
+      <div class="hero-actions">
+        <button class="btn btn-primary btn-lg" id="btnStart" type="button">Mulai Kenali Diriku</button>
+        <button class="btn btn-ghost btn-lg hidden" id="btnResume" type="button">Lanjutkan Hasilku</button>
+      </div>
+      <p class="hero-meta">Dua mode tes, singkat 43 pertanyaan sekitar 7 menit atau mendalam 69 pertanyaan sekitar 12 menit, tanpa akun, hasil tersimpan di perangkatmu</p>
+    </div>
+
+    <div class="section-head">
+      <h2>Yang kamu dapatkan</h2>
+      <p>Tiga hal yang saling menyambung, dari mengenal diri sampai melangkah.</p>
+    </div>
+    <div class="cards-3">
+      <article class="card">
+        <div class="card-num">01</div>
+        <h3>Profil, bukan label</h3>
+        <p>Kekuatan, area tumbuh, minat dominan, dan gaya mengambil keputusan, dibaca dari jawabanmu, bukan dari ramalan.</p>
+      </article>
+      <article class="card">
+        <div class="card-num">02</div>
+        <h3>Arah karier yang masuk akal</h3>
+        <p>Tiga rekomendasi karier beserta alasannya. Kamu juga bebas memilih karier impianmu sendiri di luar rekomendasi.</p>
+      </article>
+      <article class="card">
+        <div class="card-num">03</div>
+        <h3>Roadmap yang bisa dijalani</h3>
+        <p>Tahapan belajar, video, buku, program, jurnal refleksi, dan rutinitas harian ringan yang disesuaikan dengan waktu luangmu.</p>
+      </article>
+    </div>
+
+    <div class="section-head">
+      <h2>Di dalam profilmu</h2>
+      <p>Geser untuk melihat lapisan yang dibaca Arahku dari jawabanmu.</p>
+    </div>
+    <div class="portrait-rail" aria-label="Lapisan profil Arahku, dapat digeser">
+      <article class="portrait p1"><img class="portrait-img" src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=720&q=80" alt="Meja kerja dengan laptop, kopi, dan catatan di dekat jendela" loading="lazy"><span class="portrait-tag">Lapisan 1</span><h3>Kekuatan</h3><p>Hal yang paling alami kamu lakukan, terlihat dari pola jawabanmu.</p></article>
+      <article class="portrait p2"><img class="portrait-img" src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=720&q=80" alt="Buku terbuka dan catatan dalam cahaya hangat" loading="lazy"><span class="portrait-tag">Lapisan 2</span><h3>Minat</h3><p>Bidang yang membuatmu bertahan lebih lama tanpa merasa dipaksa.</p></article>
+      <article class="portrait p3"><img class="portrait-img" src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=720&q=80" alt="Jembatan kayu menuju hutan hijau" loading="lazy"><span class="portrait-tag">Lapisan 3</span><h3>Gaya keputusan</h3><p>Cara kamu menimbang pilihan saat situasinya tidak hitam putih.</p></article>
+      <article class="portrait p4"><img class="portrait-img" src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=720&q=80" alt="Tunas muda tumbuh di nampan semai" loading="lazy"><span class="portrait-tag">Lapisan 4</span><h3>Area tumbuh</h3><p>Sisi yang masih bisa diasah, dibaca tanpa menghakimi.</p></article>
+      <article class="portrait p5"><img class="portrait-img" src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=720&q=80" alt="Jalan panjang menuju horizon di antara tebing" loading="lazy"><span class="portrait-tag">Lapisan 5</span><h3>Arah karier</h3><p>Tiga rekomendasi beserta alasannya, bukan vonis masa depan.</p></article>
+      <article class="portrait p6"><img class="portrait-img" src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=720&q=80" alt="Peta, kamera, dan catatan perjalanan di atas meja" loading="lazy"><span class="portrait-tag">Lapisan 6</span><h3>Roadmap</h3><p>Langkah kecil harian yang realistis dengan kesibukanmu.</p></article>
+    </div>
+
+    <div class="how">
+      <div class="section-head in-how">
+        <h2>Cara kerjanya</h2>
+        <p>Lima langkah dari konteks hidupmu sampai roadmap yang bisa dijalani.</p>
+      </div>
+      <ol class="steps">
+        <li><strong>Ceritakan konteksmu</strong>: tahap hidup, kesibukan, dan waktu yang bisa kamu sisihkan.</li>
+        <li><strong>Ikuti tesnya</strong>: pilih mode singkat atau mendalam, lalu jawab pertanyaan minat, kepribadian, dan studi kasus situasi nyata.</li>
+        <li><strong>Lihat profilmu</strong>: kekuatan, area tumbuh, dan rekomendasi arah karier.</li>
+        <li><strong>Pilih targetmu</strong>: dari rekomendasi, katalog, atau karier impianmu sendiri.</li>
+        <li><strong>Jalani roadmap-nya</strong>: langkah kecil harian, checklist, dan refleksi.</li>
+      </ol>
+      <p class="disclaimer">Catatan: hasil Arahku adalah bahan refleksi dan pengarahan awal, bukan diagnosis psikologis dan bukan penentu masa depanmu. Kamu tetap pemegang keputusan terakhir atas jalanmu sendiri.</p>
+    </div>
+    <div class="how">
+      <div class="section-head in-how">
+        <h2>Dasar ilmiah dan batasannya</h2>
+        <p>Supaya kamu tahu hasil ini berdasar apa, dan sejauh mana bisa dipercaya.</p>
+      </div>
+      <p>Arahku memakai kerangka minat RIASEC Holland untuk memetakan aktivitas yang kamu sukai, Big Five untuk membahas kecenderungan cara bekerja, dan skenario untuk refleksi pilihan. Kesesuaian minat berhubungan dengan kepuasan dan kinerja, tetapi hubungannya kecil sampai sedang, jadi hasil ini titik awal eksplorasi, bukan diagnosis, bukan prediksi pasti, dan bukan pengganti konseling karier atau psikolog.</p>
+      <p>Pertanyaan kepribadian memakai IPIP-BFM-25 Indonesia, 25 butir yang diuji Akhtar dan Azwar pada 2018 ke 1.003 responden Indonesia dengan reliabilitas tiap sifat di atas 0,70. Butir minat Arahku ditulis sendiri mengikuti definisi tipe Holland dan belum diuji reliabilitasnya ke responden Indonesia, pengujian itu masih menunggu responden dan belum dilakukan. Skor persen adalah posisi jawabanmu pada skala tes ini, bukan persentil populasi.</p>
+      <p>Dalam versi Inggris, pertanyaan kepribadian memakai butir IPIP asli berbahasa Inggris yang setara. Butir Inggris itu belum diuji ke responden Indonesia, jadi reliabilitas versi Indonesia tidak otomatis berlaku untuk versi Inggris.</p>
+      <p>Kode dan profil minat karier mengacu data okupasi O*NET Database 31.1 dari U.S. Department of Labor, Employment and Training Administration, dipakai di bawah lisensi Creative Commons Attribution 4.0 International, dengan perubahan berupa pemilihan okupasi, penerjemahan nama, dan penyesuaian konteks Indonesia. Kemiripan dihitung dari korelasi enam skor minatmu dengan enam skor profil okupasi. Konteks pasar kerja Indonesia bisa berbeda dari Amerika Serikat.</p>
+    </div>
+  </section>
+
+  <!-- ONBOARDING -->
+  <section id="view-onboarding" class="view hidden">
+    <p class="eyebrow">Langkah 1 dari 3, konteksmu</p>
+    <h2 class="page-title">Sebelum mulai, ceritakan sedikit tentang hidupmu saat ini.</h2>
+    <p class="page-sub">Saran untuk siswa SMA, mahasiswa, dan profesional yang sedang stuck tentu berbeda. Jawabanmu di sini membuat rekomendasi kami lebih akurat.</p>
+    <form id="onboardingForm" class="form-card">
+      <fieldset>
+        <legend>Pilih mode tesmu</legend>
+        <div class="choice-grid mode-grid" data-field="mode">
+          <button type="button" class="choice mode-choice" data-value="singkat">
+            <strong>Mode singkat</strong>
+            <span>43 pertanyaan, sekitar 7 menit. Gambaran awal yang cukup untuk mulai melangkah.</span>
+          </button>
+          <button type="button" class="choice mode-choice" data-value="mendalam">
+            <strong>Mode mendalam</strong>
+            <span>69 pertanyaan, sekitar 12 menit. Minat dibaca lebih rinci, lengkap dengan penanda keandalan.</span>
+          </button>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Kamu saat ini berada di tahap apa?</legend>
+        <div class="choice-grid" data-field="stage">
+          <button type="button" class="choice" data-value="sma">Siswa SMA / sederajat</button>
+          <button type="button" class="choice" data-value="mahasiswa">Mahasiswa</button>
+          <button type="button" class="choice" data-value="profesional">Profesional / dosen / pekerja</button>
+          <button type="button" class="choice" data-value="lainnya">Lainnya</button>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Seberapa padat kesibukanmu sehari-hari?</legend>
+        <div class="choice-grid" data-field="busyness">
+          <button type="button" class="choice" data-value="santai">Relatif santai</button>
+          <button type="button" class="choice" data-value="sedang">Sedang, masih ada celah</button>
+          <button type="button" class="choice" data-value="padat">Padat sekali</button>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Berapa waktu yang realistis bisa kamu sisihkan per hari untuk belajar/berlatih?</legend>
+        <div class="choice-grid" data-field="minutes">
+          <button type="button" class="choice" data-value="10">± 10 menit</button>
+          <button type="button" class="choice" data-value="25">15–30 menit</button>
+          <button type="button" class="choice" data-value="45">30–60 menit</button>
+          <button type="button" class="choice" data-value="90">Lebih dari 1 jam</button>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Apa tujuan utamamu saat ini?</legend>
+        <div class="choice-grid" data-field="goal">
+          <button type="button" class="choice" data-value="jurusan">Memilih jurusan / arah studi</button>
+          <button type="button" class="choice" data-value="karier">Menentukan karier</button>
+          <button type="button" class="choice" data-value="pivot">Pindah arah / keluar dari rasa stuck</button>
+          <button type="button" class="choice" data-value="tumbuh">Mengenal diri & bertumbuh</button>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Dalam memilih jalan hidup, apa yang paling penting buatmu?</legend>
+        <div class="choice-grid" data-field="value">
+          <button type="button" class="choice" data-value="penghasilan">Penghasilan & stabilitas</button>
+          <button type="button" class="choice" data-value="dampak">Dampak bagi orang lain</button>
+          <button type="button" class="choice" data-value="kebebasan">Kebebasan & fleksibilitas</button>
+          <button type="button" class="choice" data-value="kreativitas">Kreativitas & ekspresi diri</button>
+          <button type="button" class="choice" data-value="tumbuh">Belajar & tantangan baru</button>
+        </div>
+      </fieldset>
+      <p class="form-error hidden" id="onboardingError">Lengkapi dulu semua pilihan di atas ya.</p>
+      <div class="form-actions">
+        <button class="btn btn-ghost" id="btnOnboardingBack" type="button">Kembali</button>
+        <button class="btn btn-primary" type="submit">Lanjut ke Tes</button>
+      </div>
+    </form>
+  </section>
+
+  <!-- TEST -->
+  <section id="view-test" class="view hidden">
+    <p class="eyebrow">Langkah 2 dari 3, tes pengenalan diri</p>
+    <div class="progress-wrap">
+      <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+      <p class="progress-label" id="progressLabel">Pertanyaan 1 dari 43</p>
+    </div>
+    <div class="question-card" id="questionCard"></div>
+    <div class="form-actions">
+      <button class="btn btn-ghost" id="btnPrevQ" type="button">Sebelumnya</button>
+      <button class="btn btn-primary" id="btnNextQ" type="button">Berikutnya</button>
+    </div>
+    <p class="test-note">Tidak ada jawaban benar atau salah. Jawab sesuai dirimu yang sebenarnya, bukan dirimu yang kamu harapkan.</p>
+  </section>
+
+  <!-- RESULT -->
+  <section id="view-result" class="view hidden">
+    <p class="eyebrow">Langkah 3 dari 3, profilmu</p>
+    <h2 class="page-title" id="resultTitle">Ini gambaran dirimu saat ini.</h2>
+    <p class="page-sub" id="resultIntro"></p>
+    <div id="profileContent"></div>
+
+    <h3 class="section-title">Arah karier yang layak kamu eksplorasi</h3>
+    <p class="page-sub">Urutan ini dari kemiripan pola enam skor minatmu dengan profil okupasi resmi O*NET. Ini arah eksplorasi, bukan vonis dan bukan kepastian cocok. Baca alasannya, lalu pilih yang paling menggerakkanmu, atau tentukan targetmu sendiri di bawah.</p>
+    <div class="cards-3" id="recommendations"></div>
+
+    <div class="form-card" id="chooseTarget">
+      <h3>Pilih target kariermu</h3>
+      <label class="field-label" for="careerSelect">Dari katalog karier Arahku</label>
+      <select id="careerSelect" class="select"></select>
+      <label class="field-label" for="dreamCareer">Atau tulis karier impianmu sendiri</label>
+      <input id="dreamCareer" class="input" type="text" placeholder="mis. arsitek, chef, pilot, penulis novel…" autocomplete="off">
+      <p class="hint">Kalau kamu menulis karier impian, kami carikan roadmap spesifiknya; bila belum ada, kami petakan ke klaster terdekat.</p>
+      <div class="form-actions">
+        <button class="btn btn-ghost" id="btnRetake" type="button">Ulangi Tes</button>
+        <button class="btn btn-primary" id="btnToRoadmap" type="button">Lihat Roadmap-ku</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROADMAP -->
+  <section id="view-roadmap" class="view hidden">
+    <p class="eyebrow">Roadmap belajar</p>
+    <h2 class="page-title" id="roadmapTitle"></h2>
+    <p class="page-sub" id="roadmapIntro"></p>
+    <div id="roadmapContent"></div>
+    <div class="form-actions">
+      <button class="btn btn-ghost" id="btnBackResult" type="button">Kembali ke Profil</button>
+      <button class="btn btn-ghost" id="btnResetAll" type="button">Mulai Ulang dari Awal</button>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p><img class="footer-logo" src="logo.svg" alt="" aria-hidden="true" width="26" height="26"><strong>Arahku</strong> adalah prototipe, hasil tes adalah bahan refleksi, bukan diagnosis psikologis.</p>
+    <p class="footer-small">Data jawabanmu hanya tersimpan di browser perangkat ini. Data okupasi O*NET Database 31.1, U.S. Department of Labor, lisensi CC BY 4.0. Butir kepribadian IPIP-BFM-25 Indonesia, Akhtar dan Azwar 2018, IPIP domain publik.</p>
+    <p class="footer-credit">Dibuat oleh Ibrahim, <a href="mailto:ibrahim14102914@gmail.com">ibrahim14102914@gmail.com</a></p>
+  </div>
+</footer>
+
+<script src="katalog.js"></script>
+<script src="app.js"></script>
+<script src="i18n-a.js"></script>
+<script src="i18n-b.js"></script>
+<script src="i18n.js"></script>
+<script>
+(function(){
+  if(!("IntersectionObserver" in window)) return;
+  if(window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  document.documentElement.classList.add("rv-on");
+  var SEL = ".section-head, #view-landing .cards-3 .card, .steps li, .profile-grid .panel, #recommendations .card, .stage, .note-box, .streak-box";
+  var io = new IntersectionObserver(function(entries){
+    var batch = entries.filter(function(e){ return e.isIntersecting; });
+    batch.forEach(function(entry, i){
+      io.unobserve(entry.target);
+      setTimeout(function(){ entry.target.classList.add("in"); }, Math.min(i, 5) * 170);
+    });
+  }, { threshold: 0.18, rootMargin: "0px 0px -6% 0px" });
+  function watch(root){
+    (root || document).querySelectorAll(SEL).forEach(function(el){
+      if(el.classList.contains("rv")) return;
+      el.classList.add("rv");
+      io.observe(el);
+    });
+  }
+  watch(document);
+  ["profileContent", "recommendations", "roadmapContent"].forEach(function(id){
+    var host = document.getElementById(id);
+    if(!host || !("MutationObserver" in window)) return;
+    new MutationObserver(function(){ watch(host); collectTracks(); paintProgress(); }).observe(host, { childList: true, subtree: true });
+  });
+  var tracks = [];
+  function collectTracks(){
+    tracks = Array.prototype.slice.call(document.querySelectorAll(".steps, .stage-list"));
+  }
+  collectTracks();
+  var ticking = false;
+  function paintProgress(){
+    ticking = false;
+    var mid = window.innerHeight * 0.62;
+    tracks.forEach(function(track){
+      if(!track.offsetParent && track.getBoundingClientRect().height === 0) return;
+      var r = track.getBoundingClientRect();
+      if(r.height === 0) return;
+      var p = (mid - r.top) / r.height * 100;
+      p = Math.max(0, Math.min(100, p));
+      track.style.setProperty("--prog", p.toFixed(1));
+    });
+  }
+  function onScroll(){
+    if(ticking) return;
+    ticking = true;
+    requestAnimationFrame(paintProgress);
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  window.addEventListener("resize", onScroll);
+  document.addEventListener("click", function(){ setTimeout(function(){ collectTracks(); paintProgress(); }, 80); });
+  paintProgress();
+})();
+</script>
+<script>
+(function(){
+  var sel = document.getElementById("careerSelect");
+  if(!sel) return;
+  var wrap = document.createElement("div");
+  wrap.className = "custom-select";
+  sel.parentNode.insertBefore(wrap, sel);
+  wrap.appendChild(sel);
+  sel.setAttribute("aria-hidden", "true");
+  sel.tabIndex = -1;
+
+  var btn = document.createElement("button");
+  btn.type = "button";
+  btn.className = "cs-btn";
+  btn.setAttribute("aria-haspopup", "listbox");
+  btn.setAttribute("aria-expanded", "false");
+  btn.innerHTML = '<span class="cs-label"></span><span class="cs-chev" aria-hidden="true"></span>';
+
+  var panel = document.createElement("div");
+  panel.className = "cs-panel";
+  panel.setAttribute("role", "listbox");
+  panel.setAttribute("aria-label", "Dari katalog karier Arahku");
+  panel.hidden = true;
+
+  wrap.appendChild(btn);
+  wrap.appendChild(panel);
+
+  var label = document.querySelector('label[for="careerSelect"]');
+  if(label) label.addEventListener("click", function(e){ e.preventDefault(); btn.focus(); });
+
+  function sync(){
+    var current = sel.options[sel.selectedIndex];
+    btn.querySelector(".cs-label").textContent = current ? current.textContent : "Pilih karier";
+    panel.innerHTML = "";
+    Array.prototype.forEach.call(sel.options, function(opt){
+      var item = document.createElement("button");
+      item.type = "button";
+      item.className = "cs-opt";
+      item.setAttribute("role", "option");
+      item.dataset.value = opt.value;
+      item.setAttribute("aria-selected", opt.value === sel.value ? "true" : "false");
+      var text = document.createElement("span");
+      text.textContent = opt.textContent;
+      var check = document.createElement("span");
+      check.className = "cs-check";
+      check.setAttribute("aria-hidden", "true");
+      check.textContent = "\u2713";
+      item.appendChild(text);
+      item.appendChild(check);
+      item.addEventListener("click", function(){ choose(opt.value); });
+      panel.appendChild(item);
+    });
+  }
+  function open(focusSelected){
+    sync();
+    panel.hidden = false;
+    btn.setAttribute("aria-expanded", "true");
+    if(focusSelected){
+      var active = panel.querySelector('[aria-selected="true"]') || panel.querySelector(".cs-opt");
+      if(active){ active.focus(); active.scrollIntoView({ block: "nearest" }); }
+    }
+  }
+  function close(refocus){
+    panel.hidden = true;
+    btn.setAttribute("aria-expanded", "false");
+    if(refocus) btn.focus();
+  }
+  function choose(value){
+    if(sel.value !== value){
+      sel.value = value;
+      sel.dispatchEvent(new Event("change", { bubbles: true }));
+    }
+    sync();
+    close(true);
+  }
+  btn.addEventListener("click", function(){
+    if(panel.hidden) open(false); else close(false);
+  });
+  btn.addEventListener("keydown", function(e){
+    if(e.key === "ArrowDown" || e.key === "ArrowUp"){
+      e.preventDefault();
+      open(true);
+    } else if(e.key === "Escape" && !panel.hidden){
+      close(true);
+    }
+  });
+  panel.addEventListener("keydown", function(e){
+    var items = Array.prototype.slice.call(panel.querySelectorAll(".cs-opt"));
+    var i = items.indexOf(document.activeElement);
+    if(e.key === "ArrowDown"){
+      e.preventDefault();
+      var next = items[Math.min(i + 1, items.length - 1)];
+      if(next){ next.focus(); next.scrollIntoView({ block: "nearest" }); }
+    } else if(e.key === "ArrowUp"){
+      e.preventDefault();
+      var prev = items[Math.max(i - 1, 0)];
+      if(prev){ prev.focus(); prev.scrollIntoView({ block: "nearest" }); }
+    } else if(e.key === "Home"){
+      e.preventDefault();
+      if(items[0]) items[0].focus();
+    } else if(e.key === "End"){
+      e.preventDefault();
+      if(items.length) items[items.length - 1].focus();
+    } else if(e.key === "Escape"){
+      e.preventDefault();
+      close(true);
+    } else if(e.key === "Tab"){
+      close(false);
+    }
+  });
+  document.addEventListener("click", function(e){
+    if(!panel.hidden && !wrap.contains(e.target)) close(false);
+  });
+  sel.addEventListener("change", sync);
+  if("MutationObserver" in window){
+    new MutationObserver(sync).observe(sel, { childList: true });
+  }
+  sync();
+})();
+</script>
+</body>
+</html>

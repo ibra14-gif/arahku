@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Logo Arahku">
+  <defs>
+    <linearGradient id="arahku-sky" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2A4A85"/>
+      <stop offset="0.55" stop-color="#16294F"/>
+      <stop offset="1" stop-color="#0B1730"/>
+    </linearGradient>
+    <linearGradient id="arahku-route" x1="22" y1="39" x2="43" y2="33" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#A9BEE6"/>
+      <stop offset="1" stop-color="#D7E4F8"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="17" fill="url(#arahku-sky)"/>
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="16.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="1.5"/>
+  <path d="M19.5 47 32 16.5 44.5 47" fill="none" stroke="#FFFFFF" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M23.2 38.2c3.2-3.4 6.2-3.9 9.4-1.7 2.7 1.9 5.4 1.6 8.4-1" fill="none" stroke="url(#arahku-route)" stroke-width="4.2" stroke-linecap="round"/>
+  <circle cx="43.6" cy="33.9" r="3.1" fill="#D7E4F8"/>
+</svg>
